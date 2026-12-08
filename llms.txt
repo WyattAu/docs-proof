@@ -1,10 +1,10 @@
 # docs-proof
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Lean proof certificates for docs sites: versioned record (theorem, source hash, toolchain, kernel result) with a verifier that flags stale sources or toolchains. Zero Lean linkage. docs-core extension program (SPEC.md REQ-P). Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [docs-proof](https://docs.rs/docs-proof): v?, 
+- [docs-proof](https://docs.rs/docs-proof): v0.1.2, Lean proof certificates for docs sites: versioned record (theorem, source hash, toolchain, kernel result) with a verifier that flags stale sources or toolchains. Zero Lean linkage. docs-core extension program (SPEC.md REQ-P)
 
 ## Docs
 
