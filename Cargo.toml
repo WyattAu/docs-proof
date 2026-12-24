@@ -65,3 +65,6 @@ strip = true
 # loudly instead of half-answering.
 opt-level = "z"
 panic = "abort"
+
+[profile.test]
+overflow-checks = true
